@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/espressif/esp-bsp/850ee485e9b03c32bc2a2bbc433dbfe98c132a6d/components/lcd/esp_lcd_gc9a01
